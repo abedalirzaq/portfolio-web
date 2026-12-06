@@ -733,47 +733,56 @@ export const SPECIALTIES: SpecialtyItem[] = [
     code: "SPEC-05",
     title: { en: "AI Engineering", ar: "هندسة الذكاء الاصطناعي (AI Engineering)" },
     shortDesc: {
-      en: "Video recommendation engines, content discovery ranking, Python pipelines & Data Science foundations.",
-      ar: "أنظمة توصية الفيديو، محركات اكتشاف المحتوى، بايثون، وأسس علم البيانات.",
+      en: "AI Agents, Agentic Workflows & MCP, LLMs, RAG & Vector Databases, Machine Learning, Deep Learning, MLOps & LLMOps.",
+      ar: "بناء AI Agents و Agentic Workflows و MCP، التعامل مع LLMs، أنظمة RAG و Vector Databases، Machine Learning، Deep Learning، و MLOps / LLMOps.",
     },
     heroStatement: {
-      en: "Turning user behavior and content signals into intelligent, real-time recommendations.",
-      ar: "تحويل سلوك المستخدم وإشارات المحتوى إلى توصيات ذكية وفورية.",
+      en: "I combine my academic foundation in AI, Deep Learning, and Machine Learning (Bachelor's degree in AI & Data Science) with hands-on experience working with LLMs, building AI Agents, and orchestrating complex Agentic Workflows — alongside 7+ years of Software Engineering expertise in designing scalable systems, to deliver reliable, intelligent software products ready for production.",
+      ar: "أجمع بين دراستي الأكاديمية في مرحلة البكالوريوس (تخصص ذكاء اصطناعي وعلم بيانات) في الذكاء الاصطناعي، Deep Learning، و Machine Learning وخبرتي العملية في التعامل مع الـ LLMs وبناء AI Agents وتصميم Workflows معقدة — إلى جانب خبرتي كـ Software Engineer في بناء أنظمة قابلة للتوسع، للخروج بأنظمة ذكية متكاملة وموثوقة في بيئة الـ Production.",
     },
     experienceYears: "3+ Years",
     overview: {
-      en: "Backed by academic study in AI & Data Science at Tafila Technical University and production experience at Freedoms, I build practical AI systems — from video recommendation algorithms to intelligent content discovery and search ranking.",
-      ar: "بدعم من دراستي في الذكاء الاصطناعي وعلم البيانات بجامعة الطفيلة التقنية وخبرتي العملية في منصة Freedoms، أعمل على بناء أنظمة ذكاء اصطناعي عملية تشمل خوارزميات توصية الفيديو والبحث الذكي.",
+      en: "Technically, I build end-to-end AI architectures using Python, FastAPI, LangChain/LangGraph, and MCP for Agentic Workflows; PyTorch, Scikit-learn, and Hugging Face for ML/Deep Learning; and Vector Databases (pgvector, Qdrant, Pinecone) with Embeddings for RAG. A core focus of my engineering is designing intelligent systems at the lowest possible cost — leveraging smart Model Routing, Semantic Caching with Redis, prompt/context compression, and latency/token optimization.",
+      ar: "من الناحية التقنية، أستخدم أدوات مثل Python و FastAPI و LangChain / LangGraph و MCP لبناء الـ AI Agents و الـ Agentic Workflows، و PyTorch و Scikit-learn و Hugging Face لنماذج الـ ML و الـ Deep Learning، بالإضافة إلى Vector Databases (مثل pgvector و Qdrant و Pinecone) مع Embeddings لأنظمة الـ RAG. أركّز بشكل خاص على تصميم أنظمة ذكية بأقل تكلفة تشغيلية ممكنة عبر Model Routing الذكي، Semantic Caching باستخدام Redis، وتقليل استهلاك الـ Tokens.",
     },
     pillars: [
       {
-        title: { en: "Recommendation Systems", ar: "أنظمة التوصية (Recommendation Systems)" },
+        title: { en: "AI Agents, MCP, RAG & Fine-Tuning", ar: "AI Agents, MCP, RAG & Fine-Tuning" },
         desc: {
-          en: "Designed and implemented AI algorithms for personalized short-form video feeds and content suggestions.",
-          ar: "تصميم وتنفيذ خوارزميات ذكاء اصطناعي لاقتراح الفيديوهات والمحتوى المناسب لكل مستخدم.",
+          en: "Designing autonomous AI Agents, Agentic Workflows, and MCP tool integrations alongside RAG pipelines (Embeddings & Vector Databases), Fine-tuning, Model Evaluation, and Guardrails so LLMs execute complex tasks accurately with minimal hallucination.",
+          ar: "تصميم AI Agents و Agentic Workflows وتكاملات MCP، إلى جانب أنظمة RAG (Embeddings & Vector Databases) و Fine-tuning و Model Evaluation و Guardrails لتمكين الـ LLMs من تنفيذ المهام المعقدة بدقة وأقل هلوسة.",
         },
       },
       {
-        title: { en: "Content Discovery & Search", ar: "اكتشاف المحتوى والبحث المتقدم" },
+        title: { en: "Machine Learning, Algorithms & Applications", ar: "Machine Learning, Algorithms & Applications" },
         desc: {
-          en: "Relevance ranking and smart search indexing so users find high-value content effortlessly.",
-          ar: "ترتيب النتائج وفهرسة البحث الذكي لتسهيل الوصول إلى المحتوى.",
+          en: "Applying core Machine Learning algorithms — including Supervised & Unsupervised Learning, Classification, Regression, Clustering, and Collaborative/Content-Based Filtering — to build real-world Recommendation Systems, smart ranking, and predictive analytics.",
+          ar: "تطبيق خوارزميات Machine Learning الأساسية — مثل Supervised & Unsupervised Learning، التصنيف (Classification)، التنبؤ (Regression)، التجميع (Clustering)، و Filtering — لبناء أنظمة التوصية (Recommendation Systems)، الترتيب الذكي، والتحليلات التنبؤية.",
         },
       },
       {
-        title: { en: "Python & Data Science Foundations", ar: "بايثون وعلم البيانات" },
+        title: { en: "Deep Learning, Transformers & Production AI", ar: "Deep Learning, Transformers & Production AI" },
         desc: {
-          en: "Data pipelines, feature engineering, and model integration into production backend services.",
-          ar: "معالجة البيانات، هندسة الخصائص، ودمج النماذج الذكية داخل خدمات الإنتاج.",
+          en: "Building Deep Learning and Transformer-based solutions in Python (PyTorch, Hugging Face, FastAPI) — integrated cleanly into scalable backend APIs with cost-efficient Model Routing and Semantic Caching.",
+          ar: "بناء حلول تعتمد على Deep Learning و Transformers بلغة Python (PyTorch, Hugging Face, FastAPI) — مع دمجها في أنظمة Backend قابلة للتوسع وتقليل التكلفة عبر Model Routing و Semantic Caching.",
         },
       },
     ],
     deliverables: [
-      { en: "Personalized Feed & Video Recommendation Engines", ar: "محركات توصية مخصصة للفيديو والمحتوى" },
-      { en: "Intelligent Search & Ranking Pipelines", ar: "أنظمة بحث وترتيب ذكية للمحتوى" },
-      { en: "AI-Powered Backend Services in Python", ar: "خدمات ذكاء اصطناعي خلفية بلغة Python" },
+      {
+        en: "Built an embedded AI Agent inside PEA Automation's multi-tenant ERP that interacts with live business modules, executes tasks for teams, and delivers decision-support analytics.",
+        ar: "بناء AI Agent مدمج داخل نظام الـ ERP في PEA Automation يتفاعل مع البيانات الحية، ينفذ المهام للفرق والموظفين، ويوفر تحليلات لدعم اتخاذ القرار.",
+      },
+      {
+        en: "Engineered ML-driven Video Recommendation & Content Discovery pipelines for the Freedoms social platform, processing user behavior signals in real time.",
+        ar: "تطوير أنظمة Recommendation و Content Discovery تعتمد على نماذج ML وتحليل سلوك المستخدمين لحظياً في منصة Freedoms.",
+      },
+      {
+        en: "Integrated LLM workflows, intelligent automation, and ML features into production mobile and backend ecosystems using Python, Node.js, and REST APIs.",
+        ar: "دمج أنظمة الـ LLMs والأتمتة الذكية ونماذج الـ ML داخل تطبيقات الموبايل والـ Backend باستخدام Python و Node.js.",
+      },
     ],
-    stack: ["Python", "Recommendation Systems", "AI Algorithms", "Data Science", "Search Ranking", "Analytics"],
+    stack: ["AI Agents & MCP", "LLMs & Transformers", "RAG & Vector DBs", "Embeddings", "Fine-tuning & Eval", "Machine Learning", "Deep Learning", "Python", "MLOps & LLMOps", "Docker"],
   },
   {
     slug: "computer-vision",
